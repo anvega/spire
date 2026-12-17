@@ -10,7 +10,9 @@ This page describes some options to get started with SPIRE.
 
 ## Kubernetes
 
-* No official Helm chart, Kustomize file, or custom resource operator is available for SPIRE but [Quickstart for Kubernetes](https://spiffe.io/docs/latest/spire/installing/getting-started-k8s/) includes a basic set of Kubernetes YAML files for testing SPIRE Server and Agent
+* For a test cluster, start with the [Helm quickstart](https://spiffe.io/docs/latest/spire-helm-charts-hardened-about/installation/#quick-start). For production, [configure the chart for your cluster](https://spiffe.io/docs/latest/spire-helm-charts-hardened-about/installation/#production-deployment).
+
+* To see how the SPIRE Server and Agent work together, [deploy them from individual manifests](https://spiffe.io/docs/latest/try/getting-started-k8s/).
 
 * Additional Kubernetes demos are available in the [spire-tutorials](https://github.com/spiffe/spire-tutorials) repo
 
@@ -20,11 +22,11 @@ This page describes some options to get started with SPIRE.
 
 * The spiffe.io [Get SPIRE](https://spiffe.io/downloads/) page has additional download options and instructions for building SPIRE yourself
 
-* [Quickstart for Linux and MacOS X](https://spiffe.io/docs/latest/spire/installing/getting-started-linux-macos-x/) describes how to download and test a simple one-node installation of the SPIRE Server and Agent
+* [Quickstart for Linux and macOS](https://spiffe.io/docs/latest/try/getting-started-linux-macos-x/) describes how to download and test a simple one-node installation of the SPIRE Server and Agent
 
-## MacOS
+## macOS
 
-* There are no pre-built SPIRE executables available for MacOS, but [Quickstart for Linux and MacOS X](https://spiffe.io/docs/latest/spire/installing/getting-started-linux-macos-x/) describes how to download and build SPIRE to test a simple one-node installation of the SPIRE Server and Agent
+* Follow the [macOS quickstart](https://spiffe.io/docs/latest/try/getting-started-linux-macos-x/#building-spire-on-macosdarwin) to build SPIRE from source and run the server and agent locally.
 
 ## TPM
 
